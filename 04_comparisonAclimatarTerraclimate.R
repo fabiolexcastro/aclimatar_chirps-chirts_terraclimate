@@ -61,6 +61,8 @@ varb <- 'Tmax'
 clrs <- brewer.pal(n = 9, name = 'YlOrRd')
 unit <- 'Tmax'
 
+
+## The function was run manually
 make.map <- function(varb, clrs, unit){
   
   ##
@@ -176,6 +178,7 @@ make.map <- function(varb, clrs, unit){
   
   
 }
+
 
 
 
